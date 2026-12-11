@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 1rem; color: #222; }
+nav { display: flex; gap: 1rem; border-bottom: 1px solid #ccc; padding-bottom: .5rem; margin-bottom: 1rem; }
+nav a { text-decoration: none; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .4rem; border-bottom: 1px solid #eee; }
+form.inline { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; align-items: center; }
+.error { color: #b00020; background: #fdecea; padding: .5rem; border-radius: 4px; }
+.muted { color: #666; }
+.pager { display: flex; gap: 1rem; align-items: center; margin: 1rem 0; }
