@@ -35,7 +35,7 @@ router.post('/', async (req, res) => {
 
 router.patch('/:id', async (req, res) => {
   const course = await Course.findByIdAndUpdate(req.params.id, pickFields(req.body), {
-    new: true,
+    returnDocument: 'after',
     runValidators: true,
   });
   if (!course) throw new HttpError(404, 'Course not found');
